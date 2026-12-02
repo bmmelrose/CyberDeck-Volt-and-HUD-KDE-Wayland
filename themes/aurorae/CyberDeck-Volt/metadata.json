@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "KWin/Aurorae",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "CyberDeck Project"
+            }
+        ],
+        "Description": "CyberDeck Volt window decoration - neon rails, stepped glow",
+        "Id": "CyberDeck-Volt",
+        "License": "GPL-3.0-or-later",
+        "Name": "CyberDeck Volt",
+        "Version": "1.0.0"
+    }
+}

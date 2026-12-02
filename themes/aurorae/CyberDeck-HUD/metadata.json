@@ -1,0 +1,15 @@
+{
+    "KPackageStructure": "KWin/Aurorae",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "CyberDeck Project"
+            }
+        ],
+        "Description": "CyberDeck HUD window decoration - neon rails, stepped glow",
+        "Id": "CyberDeck-HUD",
+        "License": "GPL-3.0-or-later",
+        "Name": "CyberDeck HUD",
+        "Version": "1.0.0"
+    }
+}

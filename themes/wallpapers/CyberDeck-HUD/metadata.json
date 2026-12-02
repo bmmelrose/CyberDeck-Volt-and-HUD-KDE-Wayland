@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Authors": [{"Name": "CyberDeck Project"}],
+        "Id": "CyberDeck-HUD",
+        "License": "CC-BY-SA-4.0",
+        "Name": "CyberDeck HUD"
+    }
+}

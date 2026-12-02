@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=CyberDeck HUD
+Description=CyberDeck HUD login screen - angular HUD panel, live clock, glitch feedback
+Author=CyberDeck Project
+Copyright=(c) CyberDeck Project
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.0.0
+Website=
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=cyberdeck-hud
+Theme-API=2.0
+QtVersion=6
